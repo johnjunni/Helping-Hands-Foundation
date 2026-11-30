@@ -1,0 +1,21 @@
+.about { padding: 110px 0; background: var(--white); }
+.split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+}
+.split-text p {
+  font-size: 17px;
+  margin-bottom: 20px;
+  color: #333;
+}
+.split-img img {
+  width: 100%;
+  border-radius: 8px;
+  box-shadow: 16px 16px 0 var(--yellow);
+}
+@media (max-width: 900px) {
+  .split { grid-template-columns: 1fr; gap: 40px; }
+  .split-img img { box-shadow: 10px 10px 0 var(--yellow); }
+}

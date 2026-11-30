@@ -1,0 +1,38 @@
+import './Footer.css';
+
+export default function Footer() {
+  return (
+    <footer className="footer">
+      <div className="container footer-grid">
+        <div>
+          <a href="#" className="logo">HELPING<span>HANDS</span></a>
+          <p>Serving people. Changing lives. Building a future where no one is left behind.</p>
+        </div>
+        <div>
+          <h5>Explore</h5>
+          <a href="#about">About</a>
+          <a href="#programs">Our Work</a>
+          <a href="#impact">Impact</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <div>
+          <h5>Our Focus</h5>
+          <a href="#programs">Health</a>
+          <a href="#programs">Child Protection</a>
+          <a href="#programs">Women Empowerment</a>
+          <a href="#programs">Education</a>
+        </div>
+        <div>
+          <h5>Contact</h5>
+          <p>📞 0331 000 8780</p>
+          <p>✉️ info@helpinghandsfoundation.org</p>
+          <p>📍 Pakistan</p>
+        </div>
+      </div>
+      <div className="container footer-bottom">
+        <p>© 2026 Helping Hands Foundation. All rights reserved.</p>
+        <p>Made with ❤️ to serve people.</p>
+      </div>
+    </footer>
+  );
+}

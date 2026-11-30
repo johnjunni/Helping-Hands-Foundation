@@ -1,0 +1,25 @@
+.contact { padding: 110px 0; background: var(--white); }
+.contact-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 24px;
+  margin-top: 40px;
+}
+.contact-card {
+  background: var(--gray);
+  padding: 40px 30px;
+  border-radius: 8px;
+  text-align: center;
+  text-decoration: none;
+  color: var(--text);
+  border: 3px solid var(--black);
+  transition: all 0.25s ease;
+}
+.contact-card:hover {
+  transform: translate(-6px, -6px);
+  box-shadow: 10px 10px 0 var(--yellow);
+  background: var(--white);
+}
+.contact-card .icon { font-size: 42px; margin-bottom: 16px; }
+.contact-card h3 { font-size: 20px; margin-bottom: 8px; }
+.contact-card p { font-size: 15px; color: #555; word-break: break-word; }

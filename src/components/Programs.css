@@ -1,0 +1,21 @@
+.programs { padding: 110px 0; background: var(--gray); }
+.program-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+  margin-top: 40px;
+}
+.program-card {
+  background: var(--white);
+  padding: 40px 30px;
+  border-radius: 8px;
+  border: 3px solid var(--black);
+  transition: all 0.25s ease;
+}
+.program-card:hover {
+  transform: translate(-6px, -6px);
+  box-shadow: 10px 10px 0 var(--black);
+}
+.program-card .icon { font-size: 42px; margin-bottom: 18px; }
+.program-card h3 { font-size: 22px; margin-bottom: 12px; }
+.program-card p { font-size: 15px; color: #555; }
