@@ -1,0 +1,24 @@
+/* ===== EMPTY STATE ===== */
+.gallery-empty-box {
+  text-align: center;
+  padding: 60px 20px;
+  background: var(--gray);
+  border-radius: 8px;
+  border: 2px dashed #ccc;
+}
+.gallery-empty-box p {
+  font-size: 18px;
+  color: #777;
+  margin-bottom: 8px;
+}
+.gallery-empty-hint {
+  font-size: 14px;
+  color: #999;
+}
+.gallery-empty-hint code {
+  background: var(--black);
+  color: var(--yellow);
+  padding: 2px 8px;
+  border-radius: 3px;
+  font-size: 13px;
+}

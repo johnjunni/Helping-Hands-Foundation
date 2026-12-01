@@ -12,11 +12,13 @@ export default function Navbar() {
   }, []);
 
   const links = [
-    { label: 'About', href: '#about' },
-    { label: 'Our Work', href: '#programs' },
-    { label: 'Impact', href: '#impact' },
-    { label: 'Contact', href: '#contact' },
-  ];
+  { label: 'About', href: '#about' },
+  { label: 'Our Work', href: '#programs' },
+  { label: 'Gallery', href: '#gallery' },
+  // { label: 'Team', href: '#team' },          // ⬅️ NEW
+  { label: 'Impact', href: '#impact' },
+  { label: 'Contact', href: '#contact' },
+];
 
   return (
     <nav className={`navbar ${scrolled ? 'scrolled' : ''}`}>

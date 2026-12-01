@@ -12,6 +12,8 @@ export default function Footer() {
           <h5>Explore</h5>
           <a href="#about">About</a>
           <a href="#programs">Our Work</a>
+          <a href="#gallery">Gallery</a>
+          {/* <a href="#team">Team</a> */}
           <a href="#impact">Impact</a>
           <a href="#contact">Contact</a>
         </div>
@@ -24,8 +26,8 @@ export default function Footer() {
         </div>
         <div>
           <h5>Contact</h5>
-          <p>📞 0331 000 8780</p>
-          <p>✉️ info@helpinghandsfoundation.org</p>
+          <p>📞 +92 333 8953441</p>
+          <p>✉️ info.helpinghands46@gamil.com</p>
           <p>📍 Pakistan</p>
         </div>
       </div>

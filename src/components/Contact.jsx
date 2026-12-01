@@ -1,8 +1,8 @@
 import './Contact.css';
 
 const contacts = [
-  { icon: '📞', title: 'Call Us', value: '0331 000 8780', href: 'tel:03310008780' },
-  { icon: '✉️', title: 'Email Us', value: 'info@helpinghandsfoundation.org', href: 'mailto:info@helpinghandsfoundation.org' },
+  { icon: '📞', title: 'Call Us', value: '+92 333 8953441', href: 'tel:+92 333 8953441' },
+  { icon: '✉️', title: 'Email Us', value: 'info.helpinghands46@gamil.com', href: 'mailto:info.helpinghands46@gamil.com' },
   { icon: '📍', title: 'Visit Us', value: 'Pakistan', href: '#' },
 ];
 
