@@ -1,1 +1,1 @@
-# Helping-Hands-Foundation-React
+# helping-hands-foundation
