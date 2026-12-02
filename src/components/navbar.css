@@ -14,7 +14,7 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 16px 24px;
+  padding: 12px 24px;
 }
 .logo {
   font-size: 22px;
@@ -27,7 +27,7 @@
 
 .nav-links {
   display: flex;
-  gap: 36px;
+  gap: 32px;
   list-style: none;
 }
 .nav-links a {
@@ -39,6 +39,38 @@
 }
 .nav-links a:hover { color: #e6a800; }
 
+/* ===== LOGO IMAGE ===== */
+.logo-link {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  flex-shrink: 0;
+}
+.logo-img {
+  height: 120px;          /* ⬅️ Logo ki height — adjust kar sakte hain */
+  width: 120px;           /* Aspect ratio maintain */
+  /* object-fit: contain; */
+  /* display: block; */
+  transition: transform 0.25s ease;
+}
+.logo-link:hover .logo-img {
+  transform: scale(1.05);
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 900px) {
+  .logo-img {
+    height: 50px;
+  }
+}
+
+@media (max-width: 640px) {
+  .logo-img {
+    height: 42px;
+  }
+}
+
+/* Hamburger */
 .hamburger {
   display: none;
   background: none;
@@ -47,11 +79,52 @@
   cursor: pointer;
 }
 
+/* ===== NAV RIGHT — VERTICAL STACK ===== */
+.nav-right {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;   /* Right side alignment */
+  gap: 10px;
+}
+/* Donate button — compact */
+.nav-donate {
+  margin-top: 5px;
+  padding: 8px 18px !important;
+  font-size: 15px !important;
+}
+
+/* Social icons — chhoti */
+.nav-right .social-links {
+  gap: 6px;
+  padding-bottom: 10px;
+}
+.nav-right .social-btn {
+  width: 26px;
+  height: 26px;
+}
+.nav-right .social-btn svg {
+  width: 14px;
+  height: 14px;
+}
+
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 900px) {
+  .nav-right {
+    flex-direction: row;
+    align-items: center;
+    gap: 12px;
+  }
+  .nav-right .social-links {
+    display: none;   /* Mobile par social icons hide (menu mein dikhenge) */
+  }
+}
+
 @media (max-width: 640px) {
   .nav-links {
     display: none;
     position: absolute;
-    top: 70px;
+    top: 100%;
     right: 24px;
     background: #fff;
     flex-direction: column;
@@ -61,7 +134,7 @@
     gap: 18px;
   }
   .nav-links.open { display: flex; }
-  .nav-donate { display: none; }
+  .nav-donate { display: inline-block !important; }
   .hamburger { display: block; }
   .logo { font-size: 18px; }
 }

@@ -23,3 +23,72 @@
 .contact-card .icon { font-size: 42px; margin-bottom: 16px; }
 .contact-card h3 { font-size: 20px; margin-bottom: 8px; }
 .contact-card p { font-size: 15px; color: #555; word-break: break-word; }
+/* ===== SOCIAL SECTION ===== */
+.social-section {
+  margin-top: 70px;
+  text-align: center;
+}
+.social-heading {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 26px;
+  margin-bottom: 8px;
+}
+.social-sub {
+  color: #777;
+  font-size: 15px;
+  margin-bottom: 30px;
+}
+.social-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 16px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+.social-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 20px 22px;
+  border-radius: 8px;
+  border: 2px solid #ddd;
+  text-decoration: none;
+  color: var(--text);
+  background: #fafafa;
+  transition: all 0.25s ease;
+}
+.social-card:hover {
+  transform: translate(-4px, -4px);
+  box-shadow: 6px 6px 0 var(--pink);
+  border-color: var(--black);
+}
+.social-card-icon {
+  font-size: 32px;
+  flex-shrink: 0;
+}
+.social-card-body {
+  flex: 1;
+  text-align: left;
+}
+.social-card-body h4 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 16px;
+  margin-bottom: 2px;
+}
+.social-card-body p {
+  font-size: 13px;
+  color: #777;
+}
+.social-card-arrow {
+  font-size: 20px;
+  font-weight: 700;
+  color: #999;
+}
+.social-card-facebook { border-left: 5px solid #1877f2; }
+.social-card-instagram { border-left: 5px solid #dc2743; }
+.social-card-whatsapp { border-left: 5px solid #25D366; }
+
+@media (max-width: 640px) {
+  .social-card { padding: 16px; }
+  .social-heading { font-size: 22px; }
+}
